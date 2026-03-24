@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "WebRadio Pro Background",
+  "version": "1.5",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "permissions": ["offscreen", "storage"],
+  "host_permissions": ["<all_urls>"]
+}
